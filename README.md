@@ -10,3 +10,4 @@ CI: Pylint → pytest → Docker build → smoke-test → GHCR.
 - health endpoint: `/health`;
 - образ: `ghcr.io/aleksey-zorin/devops-ci-app`;
 - основной workflow: `.github/workflows/ci.yml`.
+- Test deploy run
